@@ -179,7 +179,7 @@ def main(page: ft.Page):
         ft.Divider(height=6, color="#bcbfc4"),
         ft.Container(
             content=ft.Text(
-                "💻 Python | Google AI | talat16@gmail.com  •  v1.1",
+                "💻 Python | Google AI | ht16htt@gmail.com • v1.1",
                 size=9,
                 italic=True,
                 color="#64748b",
