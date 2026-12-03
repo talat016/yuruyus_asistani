@@ -179,7 +179,9 @@ def main(page: ft.Page):
         ft.Divider(height=6, color="#bcbfc4"),
         ft.Container(
             content=ft.Text(
-                "💻 Python | Google AI | ht16htt@gmail.com • v1.1",
+                
+                "💻 Talat Oral • Python | Google AI • v1.1",
+
                 size=9,
                 italic=True,
                 color="#64748b",
@@ -197,4 +199,4 @@ ft.run(main)
 
 # Talat Oral
 # Kasım | 2026
-# ht16htt@gmail.com
+
