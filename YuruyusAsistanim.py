@@ -180,7 +180,7 @@ def main(page: ft.Page):
         ft.Container(
             content=ft.Text(
                 
-                "💻 Talat Oral • Python | Google AI • v1.1",
+                "💻 Talat Oral • Python • v1.1",
 
                 size=9,
                 italic=True,
@@ -198,5 +198,5 @@ ft.run(main)
 
 
 # Talat Oral
-# Kasım | 2026
+# Kasım 2026
 
